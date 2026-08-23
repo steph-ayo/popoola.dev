@@ -8,7 +8,8 @@ export default function Hero() {
     >
       <div className="animate-fade-up">
         <p className="font-mono text-xs text-amber mb-5">
-          <span className="text-ok">●</span> available for work
+          {/* <span className="text-ok">●</span> available for work */}
+          ...available for work
         </p>
         <h1 className="font-display font-semibold text-4xl sm:text-5xl leading-[1.08] text-text">
           I build the systems

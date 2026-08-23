@@ -8,7 +8,7 @@ export const profile = {
   cv: "https://docs.google.com/document/d/1tuNQif25ls1fvtE8N7gf6aJhdBarx5IXtYRwvhtdJXU/edit?usp=sharing",
   linkedin: "https://www.linkedin.com/in/stephen-popoola-b90990233/",
   summary:
-    "I build REST APIs, real-time operations dashboards, and workflow automation with ASP.NET Core, PostgreSQL, and React.",
+    "I build REST APIs, real-time operations dashboards with Reactjs, Typescript and ASP.NET Core",
 };
 
 export const stack = {
@@ -95,7 +95,8 @@ export const projects: Project[] = [
     role: "Designed the schema, wrote the data access layer, and built the API end to end.",
     tech: ["C#", "ASP.NET Core", "Dapper", "Raw SQL", "PostgreSQL"],
     category: "Backend",
-    repo: "https://github.com/steph-ayo",
+    status: "In progress",
+    repo: "https://github.com/steph-ayo/Articles-Books-Publishing-API",
   },
   {
     id: "choir-system",
@@ -115,17 +116,20 @@ export const projects: Project[] = [
     ],
     category: "Full-Stack",
     status: "In progress",
+    repo: "https://github.com/steph-ayo",
   },
   {
     id: "telemedrx",
     name: "TelemedRx Dashboard",
     tagline: "Real-time medication request tracking, Leadway Health",
     description:
-      "A live operations dashboard connecting telemedicine, pharmacy benefits, and billing teams around medication requests — replacing manual cross-team reporting and cutting turnaround time by 70%. Shipped and in production use at Leadway.",
+      "A live operations dashboard connecting telemedicine, pharmacy benefits, and billing teams around medication requests, replacing manual cross-team reporting and cutting turnaround time by 70%. Shipped and in production use at Leadway.",
     role: "Built the dashboard and the reporting logic behind it.",
     tech: ["React.js", "Firebase", "Firestore"],
     category: "Full-Stack",
     status: "In production",
+    repo: "https://github.com/steph-ayo/TelemedRx",
+    link: "https://telemedrx.vercel.app/",
   },
   {
     id: "zealify",
@@ -136,12 +140,8 @@ export const projects: Project[] = [
     role: "Built the storefront and payment integration; currently backend-izing the checkout flow.",
     tech: ["React.js", "TypeScript", "Tailwind CSS", "Paystack API"],
     category: "Full-Stack",
-    status: "Productionizing",
+    status: "In production",
+    repo: "https://github.com/steph-ayo/zea.lify",
+    link: "https://zealifystore.vercel.app/",
   },
 ];
-
-export const education = {
-  school: "University of Lagos, Nigeria",
-  degree: "B.Sc. Biochemistry — Second Class Upper (Hons)",
-  date: "September 2024",
-};
